@@ -1,8 +1,8 @@
 # Homebrew Tap
 
-Custom Homebrew casks for macOS apps.
+Custom Homebrew casks and formulae for macOS.
 
-## Strata
+## Strata (Desktop App)
 
 Requires an Apple Silicon Mac (M1 or newer) running macOS 15 (Sequoia) or later.
 Intel Macs are not supported.
@@ -40,6 +40,23 @@ Your chats, settings, engine components, and downloaded models are kept. Add
 `--zap` only if you also want to delete Strata's app state, caches, preferences,
 and `~/.local/share/strata` / `~/.strata` directories. Downloaded model folders
 (such as `~/Documents/Strata/Models`) are never removed automatically.
+
+## Strata CLI
+
+Installs the standalone `strata` terminal CLI (`strata launch`, `strata connect`, etc.) with its bundled Python runtime, without running `install.sh`. Requires Apple Silicon and macOS 15 (Sequoia) or later.
+
+```sh
+brew install dema501/tap/strata-cli
+strata --version
+strata connect
+```
+
+To upgrade or uninstall:
+
+```sh
+brew upgrade dema501/tap/strata-cli
+brew uninstall dema501/tap/strata-cli
+```
 
 ## License
 
