@@ -1,9 +1,9 @@
 class StrataCli < Formula
   desc "Terminal CLI for the Strata local AI inference engine"
   homepage "https://github.com/Niko1221/Strata"
-  url "https://github.com/Niko1221/Strata/releases/download/v0.2.30/strata-control-0.1.77-macos-arm64.tar.gz"
-  version "0.1.77"
-  sha256 "0bc5d71cad5a5a1ec324878bb16538413d9d5725e549c46a070baafdb90f7566"
+  url "https://github.com/Niko1221/Strata/releases/download/v0.2.33/strata-control-0.1.83-macos-arm64.tar.gz"
+  version "0.1.83"
+  sha256 "9c8065fa7898e93f2c0db27705289df34389619729bc0ba71f282a8dac5b34dc"
 
   livecheck do
     url "https://github.com/Niko1221/Strata/releases/latest/download/install-manifest.txt"
